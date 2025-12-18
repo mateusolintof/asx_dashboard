@@ -1,0 +1,107 @@
+/* Google Fonts - must be first */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+@import "tailwindcss";
+
+/* ASX Design System */
+@theme {
+  /* Colors */
+  --color-asx-red: #FF1B1B;
+  --color-asx-red-dark: #CC1616;
+  --color-asx-red-light: #FF4D4D;
+
+  --color-asx-dark: #0A0A0A;
+  --color-asx-card: #141414;
+  --color-asx-card-hover: #1A1A1A;
+  --color-asx-border: #262626;
+
+  --color-asx-text: #FFFFFF;
+  --color-asx-text-muted: #A1A1AA;
+  --color-asx-text-subtle: #71717A;
+
+  --color-asx-accent: #3467EF;
+  --color-asx-accent-hover: #2856D6;
+
+  /* Status Colors */
+  --color-status-hot: #EF4444;
+  --color-status-warm: #F97316;
+  --color-status-cold: #3B82F6;
+  --color-status-qualified: #22C55E;
+  --color-status-pending: #EAB308;
+
+  /* Chart Colors */
+  --color-chart-1: #FF1B1B;
+  --color-chart-2: #3467EF;
+  --color-chart-3: #22C55E;
+  --color-chart-4: #F97316;
+  --color-chart-5: #8B5CF6;
+
+  /* Fonts */
+  --font-display: 'Tenon', system-ui, sans-serif;
+  --font-body: 'Poppins', system-ui, sans-serif;
+
+  /* Shadows */
+  --shadow-card: 0 4px 6px -1px rgb(0 0 0 / 0.3), 0 2px 4px -2px rgb(0 0 0 / 0.3);
+  --shadow-card-hover: 0 10px 15px -3px rgb(0 0 0 / 0.4), 0 4px 6px -4px rgb(0 0 0 / 0.4);
+
+  /* Border Radius */
+  --radius-sm: 0.375rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  --radius-xl: 1rem;
+}
+
+/* Base styles */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-family: var(--font-body);
+  background-color: var(--color-asx-dark);
+  color: var(--color-asx-text);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  min-height: 100vh;
+  background-color: var(--color-asx-dark);
+}
+
+#root {
+  min-height: 100vh;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-asx-card);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-asx-border);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-asx-text-subtle);
+}
+
+/* Focus styles */
+*:focus-visible {
+  outline: 2px solid var(--color-asx-red);
+  outline-offset: 2px;
+}
+
+/* Selection */
+::selection {
+  background-color: var(--color-asx-red);
+  color: white;
+}
